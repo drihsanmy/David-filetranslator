@@ -1,0 +1,4 @@
+interface:
+  display_name: "David's Filetranslator Skill"
+  short_description: "Translate docx xlsx pptx pdf with term consistency"
+  default_prompt: "Translate a document with term extraction, glossary lock, and formatting preservation."
