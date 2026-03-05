@@ -1,6 +1,6 @@
 # David's Filetranslator Skill
 
-A Codex skill for translating files with a terminology-first workflow and format-preserving output.
+A skill for translating files with a terminology-first workflow and format-preserving output.
 
 ## Features
 
