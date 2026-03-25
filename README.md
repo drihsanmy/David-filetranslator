@@ -2,6 +2,8 @@
 
 A skill for translating files with a terminology-first workflow and format-preserving output.
 
+Note: the current document parsing is powered by basic Python scripts and still needs optimization, so use with care.
+
 ## Features
 
 - Supported formats: `docx`, `xlsx`, `pptx`, `pdf`
